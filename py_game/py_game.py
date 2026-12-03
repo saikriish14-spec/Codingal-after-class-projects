@@ -11,11 +11,9 @@ def main():
     pygame.display.set_caption("Mini Sprite Adventure")
  
     # PART 2: Set sprite position and size
-    x, y = 50, 50
+    
     sprite_width, sprite_height = 60, 60
-    speed = 4
- 
-    # PART 3: Define colors
+    speed = 10
     BLACK = (0, 0, 0)
     WHITE = (255, 140, 120)
     BLUE = (0, 175, 255)
