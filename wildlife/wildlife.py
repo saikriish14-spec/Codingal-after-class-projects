@@ -91,7 +91,7 @@ def game_loop():
             fact_text,
             fact_rect
         )
-        # Update the screen
+   
         pygame.display.flip()
         clock.tick(30)
     pygame.quit()
